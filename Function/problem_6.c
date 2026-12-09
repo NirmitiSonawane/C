@@ -2,21 +2,23 @@
 
 #include <stdio.h>
 
-void temp(int c, float f);
+void temp(int c);
 
 int main() {
     int c;
-    float f;
 
-    printf("Enter Values: ");
-    scanf("%d %f", & c, & f);
+    printf("Enter Celsius: ");
+    scanf("%d", &c);
 
-    temp(c, f);
+    temp(c);
 
     return 0;
 }
 
-void temp(int c, float f) {
-        f = ((9.0 / 5.0) * c) + 32;
-        printf("Temperature is: %.2f\n", f);
-        }
+void temp(int c) {
+    float f;
+
+    f = ((9.0 / 5.0) * c) + 32;
+
+    printf("Temperature is: %.2f Fahrenheit\n", f);
+}}
